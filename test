@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>کیک</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #000;
+        }
+        img {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+            object-fit: contain;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://i.imgur.com/DvpvklR.png" alt="کیک خوشمزه">
+</body>
+</html>
